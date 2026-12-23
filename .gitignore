@@ -9,3 +9,6 @@
 
 # Arquivos temporários do Office
 ~$*
+
+# Materiais de insumo locais (não publicar)
+/src/
