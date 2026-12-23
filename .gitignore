@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# R e RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Arquivos temporários do Office
+~$*
